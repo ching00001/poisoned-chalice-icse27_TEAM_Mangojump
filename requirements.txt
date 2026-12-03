@@ -1,0 +1,8 @@
+# All preinstalled in the official container ghcr.io/poisoned-chalice/poisoned-chalice-starter:icse-2027
+torch>=2.4            # tested with 2.13 (container) and 2.11
+transformers>=4.56    # tested with 5.15.1 (container) and 4.57.6
+pandas>=2.2           # tested with 3.0.5 and 2.2.2
+numpy>=1.26           # tested with 2.5.2 and 2.2.6
+scikit-learn>=1.5     # tested with 1.9.0 and 1.7.2
+pyarrow               # reads the bundled parquet file
+psutil                # optional: measures available RAM
