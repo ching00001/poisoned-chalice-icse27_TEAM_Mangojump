@@ -82,3 +82,23 @@ finds both.
 `fp32`), `PC_RAM_GB` (RAM to assume instead of measuring it), `PC_MEM_FRAC` (GPU memory fraction, default 0.9),
 `PC_K_MIN` (minimum number of labeled files for the supervised stage, default 2000), `PC_FT` (`1` fine-tuning stage on,
 `0` off; used when `FINE_TUNE = None`), `PC_FT_FOLDS` (cross-fitting folds of the fine-tuned classifier, default 4).
+
+## Stand-in models (paper, Table II)
+
+These models were used only for the analysis in Table II of the paper; the submission itself uses no model other
+than the target. Each stand-in ran the same pipeline with the fine-tuning stage off (`PC_FT=0`) and 20,000 labeled
+files. All checkpoints are public on Hugging Face.
+
+| Table II row | Hugging Face checkpoint |
+|---|---|
+| StarCoder2-3B (also the random-init and no-header controls) | `bigcode/starcoder2-3b` |
+| StarCoder2-7B | `bigcode/starcoder2-7b` |
+| Qwen2.5-Coder-0.5B / 1.5B / 3B | `Qwen/Qwen2.5-Coder-0.5B`, `Qwen/Qwen2.5-Coder-1.5B`, `Qwen/Qwen2.5-Coder-3B` |
+| Granite-3B-Code | `ibm-granite/granite-3b-code-base-2k` |
+| Mellum-4B | `JetBrains/Mellum-4b-base` |
+| Stable Code 3B | `stabilityai/stable-code-3b` |
+| DeepSeek-Coder-1.3B | `deepseek-ai/deepseek-coder-1.3b-base` |
+| Yi-Coder-1.5B | `01-ai/Yi-Coder-1.5B` |
+| SmolLM2-135M / 1.7B | `HuggingFaceTB/SmolLM2-135M`, `HuggingFaceTB/SmolLM2-1.7B` |
+| SmolLM3-3B | `HuggingFaceTB/SmolLM3-3B` |
+| GPT-2 XL | `openai-community/gpt2-xl` |
